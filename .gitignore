@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+
+# Virtual env
+.venv/
+
+# Env
+.env
+
+# Local DB and runtime artifacts
+*.db
+*.sqlite3
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Alembic artifacts
+*.log
